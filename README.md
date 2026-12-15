@@ -8,6 +8,11 @@ pedestrian routing (MDM 2025) and joint pedestrian–vehicle optimisation (MONET
 2025). The earlier emission-exposure pipeline is archived separately as EIDE
 (INTSYS 2024). A broader summary of the whole PhD is in the SSTD 2025 paper.
 
+## Archived versions
+
+- **v0.2.3** (27 Nov 2026): [10.5281/zenodo.24600501](https://doi.org/10.5281/zenodo.24600501)
+- All versions: [10.5281/zenodo.24600500](https://doi.org/10.5281/zenodo.24600500), the concept DOI that resolves to the latest release
+
 ## Citation
 
 If you use this code, please cite the journal paper:
